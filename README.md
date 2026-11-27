@@ -57,4 +57,4 @@ FASE 3
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/c2c57e4d-51ba-419e-b747-d6fbdcf57f57" />
 
 3.2. Hoja de cálculo con presupuesto y funciónes
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/2cdbb74d-5c72-4f47-84f1-f0c55c64099d" />
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/3d76297d-c827-4600-bee6-a5b20c115b3e" />
