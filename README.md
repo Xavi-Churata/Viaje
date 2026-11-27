@@ -10,3 +10,4 @@ Google Drive: Sirve para guardar archivos en la nube y compartirlos decidiendo q
 1.2. Diferencia entre IMAP y POP3
 Con IMAP, los correos se quedan en el servidor y todo lo que haces se sincroniza en todos tus dispositivos. Con POP3, los correos se descargan en un solo ordenador y se suelen borrar del servidor, así que no se sincronizan entre equipos.
 1.3 Crear etiquetes Institut i Promocions
+<img width="331" height="177" alt="imatge" src="https://github.com/user-attachments/assets/5ff6809f-2ece-4efb-973b-6d6b084b0fd9" />
