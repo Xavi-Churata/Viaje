@@ -58,3 +58,8 @@ FASE 3
 
 3.2. Hoja de cálculo con presupuesto y funciónes
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/3d76297d-c827-4600-bee6-a5b20c115b3e" />
+
+3.3. Compartir la hoja de cálculo con el profesorado
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/39eb680e-7796-4e8d-8967-a542db0c22a9" />
+
+3.4 Crear Calendario
