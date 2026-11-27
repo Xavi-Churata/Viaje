@@ -1,4 +1,5 @@
 # Viaje
+
 FASE 1
 1. Listado de 6 herramientas de Google
 Gmail: Sirve para enviar, recibir y ordenar correos mediante etiquetas, filtros y respuestas automáticas. Lo usa cualquier persona, estudiante o empresa.
@@ -13,5 +14,19 @@ Con IMAP, los correos se quedan en el servidor y todo lo que haces se sincroniza
 1.3 Crear etiquetes Institut i Promocions
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/c68c3440-cb3e-43a4-acea-744890b69f1d" />
 
-1.4 crear 5 filtros
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/b45d2fce-63f3-4209-9707-e0b5f109f4bc" />
+1.4 crear 5 filtros y etiqueta Alemania para el viaje
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/0d06d03b-9267-441d-bcc8-6d8174c3e3bb" />
+
+1.5. Activar la respuesta automática de vacaciones
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/f9b046a6-bd71-4d35-ab29-c9d19a3d21ef" />
+
+FASE 2
+2.1. Revisar IMAP y tabla de parámetros
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/f484d13d-5871-410a-ab59-a31f2e23765e" />
+En mi cuenta educativa de Institut Puig Castellar, el botón para activar o desactivar IMAP manualmente no aparece porque el administrador del instituto ya lo gestiona y lo deja habilitado por defecto, mientras que el acceso POP está inhabilitado.
+
+Entrada IMAP: Servidor imap.gmail.com, puerto 993 y cifrado SSL/TLS.
+
+Entrada POP3: Servidor pop.gmail.com, puerto 995 y cifrado SSL/TLS.
+
+Salida SMTP: Servidor smtp.gmail.com, puerto 465 o 587 y cifrado SSL/TLS o STARTTLS.
