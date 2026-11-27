@@ -1,6 +1,7 @@
 # Viaje
 
 FASE 1
+
 1. Listado de 6 herramientas de Google
 Gmail: Sirve para enviar, recibir y ordenar correos mediante etiquetas, filtros y respuestas automáticas. Lo usa cualquier persona, estudiante o empresa.
 Google Calendar: Es una agenda online para apuntar citas, eventos que se repiten y reuniones con invitados. Ideal para equipos, estudiantes y familias.
@@ -21,6 +22,7 @@ Con IMAP, los correos se quedan en el servidor y todo lo que haces se sincroniza
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/f9b046a6-bd71-4d35-ab29-c9d19a3d21ef" />
 
 FASE 2
+
 2.1. Revisar IMAP y tabla de parámetros
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/f484d13d-5871-410a-ab59-a31f2e23765e" />
 En mi cuenta educativa de Institut Puig Castellar, el botón para activar o desactivar IMAP manualmente no aparece porque el administrador del instituto ya lo gestiona y lo deja habilitado por defecto, mientras que el acceso POP está inhabilitado.
