@@ -32,3 +32,21 @@ Entrada IMAP: Servidor imap.gmail.com, puerto 993 y cifrado SSL/TLS.
 Entrada POP3: Servidor pop.gmail.com, puerto 995 y cifrado SSL/TLS.
 
 Salida SMTP: Servidor smtp.gmail.com, puerto 465 o 587 y cifrado SSL/TLS o STARTTLS.
+
+
+
+
+
+
+
+
+
+
+
+FASE 3 
+
+3.1. Ruta en Google Maps
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/c2c57e4d-51ba-419e-b747-d6fbdcf57f57" />
+
+3.2. Hoja de cálculo con presupuesto y funciónes
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/2cdbb74d-5c72-4f47-84f1-f0c55c64099d" />
