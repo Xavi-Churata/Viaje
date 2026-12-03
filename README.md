@@ -62,7 +62,7 @@ FASE 3
 3.3. Compartir la hoja de cálculo con el profesorado
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/39eb680e-7796-4e8d-8967-a542db0c22a9" />
 
-3.4 Crear Calendario
+3.4 y 3.5. Crear calendario y añadir eventos
 
 Dia 1
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/44a54e57-9dfd-4bc5-bcf2-768e3bb9c695" />
@@ -84,3 +84,30 @@ Dia 6
 
 Dia 7
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/84826a93-fa17-4f1c-bc12-3beda6080cfc" />
+
+3.6 Lista de tareas (Google Tasks)
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/27e2f5e3-90e6-47c8-abee-26ada0a71f19" />
+
+3.7. Compartir el calendario (Con William)
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/8e4027e0-7265-4f53-94df-d4a9763bb59f" />
+
+Fase 4
+
+4.1 y 4.2. Revisión de permisos y verificación en dos pasos (2FA)
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/6c05ccc3-34c1-41d4-9ae5-7e413bbcbf9d" />
+
+4.3. Tabla de pruebas del calendario y viaje
+### Registro de pruebas (Fase 4)
+
+| N.º | Elemento probado | Acción realizada | Resultado esperado | Estado |
+| :---: | :--- | :--- | :--- | :---: |
+| 1 | Creación del calendario | Comprobar la lista de calendarios en Google Calendar | Aparece `CALENDARI_XAVI_CHURATA` creado 
+| 2 | Itinerario de 7 días | Revisar vista semanal del 4 al 10 de enero de 2027 | Hay un evento diario con ubicación y descripción 
+| 3 | Evento repetido con fin | Comprobar `Revisar equipatge i documentació` (21:00) | Se repite a diario y termina el 10 de enero 
+| 4 | Invitado a evento | Invitar al compañero al vuelo del Día 1 | El compañero acepta la invitación (`Sí`) 
+| 5 | Recordatorio previo | Revisar notificaciones del evento del Día 1 | Aviso configurado 1 día antes del viaje 
+| 6 | Lista de tareas (Tasks) | Abrir panel lateral Tasks en Calendar | 3 tareas de reservas con fecha límite 
+| 7 | Compartir calendario | Abrir `CALENDARI_XAVI_CHURATA` desde la cuenta del compañero | Ve todos los detalles sin poder editar 
+| 8 | Ruta en Google Maps | Abrir el enlace guardado de Maps | Ruta circular Barcelona-Alemania-Barcelona 
+| 9 | Presupuesto y fórmula `IF` | Revisar suma y condición en Google Sheets | Total de `1460 €` y mensaje `"Dins del pressupost"` 
+| 10 | Seguridad y permisos | Revisar permisos de Sheets y 2FA en `myaccount.google.com` | Acceso solo al profesor/compañero y 2FA activo 
