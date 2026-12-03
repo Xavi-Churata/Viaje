@@ -63,3 +63,10 @@ FASE 3
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/39eb680e-7796-4e8d-8967-a542db0c22a9" />
 
 3.4 Crear Calendario
+Dia 1
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/24634424-9968-4e8d-a3eb-f3873b924217" />
+Dia 2
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/4e905b54-d5f4-4520-a94a-1604b53d24d5" />
+Dia 3
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/dd2c4df1-641a-40a6-b313-e450c595539d" />
+Dia 4
