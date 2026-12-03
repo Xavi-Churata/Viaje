@@ -63,10 +63,24 @@ FASE 3
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/39eb680e-7796-4e8d-8967-a542db0c22a9" />
 
 3.4 Crear Calendario
+
 Dia 1
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/24634424-9968-4e8d-a3eb-f3873b924217" />
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/44a54e57-9dfd-4bc5-bcf2-768e3bb9c695" />
+
 Dia 2
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/4e905b54-d5f4-4520-a94a-1604b53d24d5" />
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/d212a19b-e33f-4b87-84ba-915953ed1263" />
+
 Dia 3
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/dd2c4df1-641a-40a6-b313-e450c595539d" />
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/4bc605cf-d1d1-478f-9a51-321f45cdb839" />
+
 Dia 4
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/e76b824e-77a8-4070-9a13-babcb9100a73" />
+
+Dia 5
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/87b1d529-2435-40ad-a0a8-ce4148cce28a" />
+
+Dia 6
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/61c90fb6-7040-4a4b-b5c3-df9f6d0cbf96" />
+
+Dia 7
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/84826a93-fa17-4f1c-bc12-3beda6080cfc" />
