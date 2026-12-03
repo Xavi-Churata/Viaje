@@ -1,5 +1,6 @@
 # Viaje
 
+
 FASE 1
 
 1. Listado de 6 herramientas de Google
@@ -29,6 +30,7 @@ Con IMAP, los correos se quedan en el servidor y todo lo que haces se sincroniza
 1.5. Activar la respuesta automática de vacaciones
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/f9b046a6-bd71-4d35-ab29-c9d19a3d21ef" />
 
+
 FASE 2
 
 2.1. Revisar IMAP y tabla de parámetros
@@ -44,22 +46,29 @@ Salida SMTP: Servidor smtp.gmail.com, puerto 465 o 587 y cifrado SSL/TLS o START
 2.2 y 2.3. Prueba de correo entre dos cuentas
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a07e5509-4bd8-41db-8fa9-9f357c3e2291" />
 
-### 2.4. Análisis del original (SPF, DKIM, DMARC y servidores)
+2.4. Análisis del  mensaje original (SPF, DKIM, DMARC y servidores)
 
-Al abrir el mensaje recibido de mi compañero (`wbautista@elpuig.xeill.net`) y pulsar en **Mostra l'original**, obtenemos los siguientes resultados de autenticación y recorrido:
+Al abrir el correo de mi compañero (`wbautista@elpuig.xeill.net`) y darle a Mostra l'original, he comprobado estos datos:
 
-* **SPF (`PASS`):** Aparece aprobado con la IP `209.85.220.41`, lo que confirma que el servidor de Google que envió el correo está autorizado por el dominio `elpuig.xeill.net`.
-* **DKIM (`PASS`):** Aparece aprobado con el dominio `elpuig-xeill-net.20260707.gappssmtp.com`, garantizando mediante firma digital que el correo no ha sido manipulado durante el envío.
-* **DMARC (`FAIL`):** A diferencia de los anteriores, DMARC marca `FAIL` porque el dominio educativo `elpuig.xeill.net` no tiene configurado un registro DNS de política DMARC estricta (o no alinea el dominio de firma DKIM por defecto de Google Workspace `gappssmtp.com` con el dominio del centro), aunque el correo es legítimo y pasa SPF y DKIM.
-* **Saltos entre servidores (`Received`):** Leyendo las líneas `Received` de abajo hacia arriba, el mensaje ha pasado por **2 servidores principales** dentro de la infraestructura de Google (tardando 11 segundos en total):
-  1. Sale del servidor de envío de Google `mail-sor-f41.google.com` (`209.85.220.41`) hacia `mx.google.com`.
-  2. Se entrega internamente en el buzón de destino (`xchurata@elpuig.xeill.net`) a través del servidor interno de Google (`2002:a05:612c:9b:b0:635:e47d:1fc5`).
+SPF (`PASS`): Sale que sí (`PASS` con la IP `209.85.220.41`), así que confirma que el servidor de Google que ha mandado el correo tiene permiso real para hacerlo desde el dominio del instituto.
+DKIM (`PASS`): También sale bien (`PASS`), lo que asegura que nadie ha tocado ni modificado el mensaje por el camino.
+DMARC (`FAIL`): Este sale fallido (`FAIL`) porque el dominio del instituto (`elpuig.xeill.net`) no tiene configurada esa regla extra en su DNS, pero el correo es totalmente real porque ya pasa tanto el SPF como el DKIM.
+Servidores por los que pasa (`Received`): Mirando el código de abajo hacia arriba, el correo ha pasado por 2 servidores de Google y solo ha tardado 11 segundos en llegar: primero sale del servidor de envío (`mail-sor-f41.google.com`) y entra directo al servidor interno de Google (`mx.google.com`) que lo deja en mi bandeja de entrada.
 
+2.5. Tabla de pruebas de correo
 
-
-
-
-
+| N.º | Qué he probado | Cómo lo he hecho | Qué esperaba | Qué ha pasado |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | Etiqueta `Institut` | Mirar el menú izquierdo de Gmail | Que salga la etiqueta en verde | Sale bien y en color verde |
+| 2 | Filtro `puig` | Recibir un correo con `puig` en el asunto | Que se ponga sola la etiqueta `Institut` | Se ha etiquetado solo al llegar |
+| 3 | Filtro `publicitat` | Recibir un correo con `publicitat` en el texto | Que se archive y vaya directo a `Promocions` | No sale en Recibidos, va directo |
+| 4 | Filtro Profesor 1 | Recibir un correo del primer profesor | Que se marque solo como importante | Sale marcado en amarillo |
+| 5 | Filtro Profesor 2 | Recibir un correo del segundo profesor | Que se marque solo como importante | Sale marcado en amarillo |
+| 6 | Filtro `Alemanya` | Recibir un correo con la palabra `Alemanya` | Que se le ponga la etiqueta `Alemanya` | Se ha aplicado bien |
+| 7 | Respuesta vacaciones | Enviar un correo desde otra cuenta | Que devuelva el mensaje `Estic de vacances!` | Ha respondido solo al momento |
+| 8 | Acceso IMAP | Entrar en *Reenviament i POP/IMAP* | Comprobar si IMAP está activado | Está activo por el dominio del centro |
+| 9 | Envío entre cuentas | Enviar correo desde la cuenta de mi compañero | Que llegue a mi bandeja y pueda responder | Ha llegado y la respuesta ha vuelto |
+| 10 | Cabeceras originales | Abrir *Mostra l'original* en el correo recibido | Ver el estado de SPF, DKIM y DMARC | SPF y DKIM dan `PASS`; DMARC da `FAIL` |
 
 
 FASE 3 
@@ -101,6 +110,7 @@ Dia 7
 
 3.7. Compartir el calendario (Con William)
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/8e4027e0-7265-4f53-94df-d4a9763bb59f" />
+
 
 Fase 4
 
