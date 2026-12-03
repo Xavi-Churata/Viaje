@@ -41,8 +41,19 @@ Entrada POP3: Servidor pop.gmail.com, puerto 995 y cifrado SSL/TLS.
 
 Salida SMTP: Servidor smtp.gmail.com, puerto 465 o 587 y cifrado SSL/TLS o STARTTLS.
 
+2.2 y 2.3. Prueba de correo entre dos cuentas
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a07e5509-4bd8-41db-8fa9-9f357c3e2291" />
 
+### 2.4. Análisis del original (SPF, DKIM, DMARC y servidores)
 
+Al abrir el mensaje recibido de mi compañero (`wbautista@elpuig.xeill.net`) y pulsar en **Mostra l'original**, obtenemos los siguientes resultados de autenticación y recorrido:
+
+* **SPF (`PASS`):** Aparece aprobado con la IP `209.85.220.41`, lo que confirma que el servidor de Google que envió el correo está autorizado por el dominio `elpuig.xeill.net`.
+* **DKIM (`PASS`):** Aparece aprobado con el dominio `elpuig-xeill-net.20260707.gappssmtp.com`, garantizando mediante firma digital que el correo no ha sido manipulado durante el envío.
+* **DMARC (`FAIL`):** A diferencia de los anteriores, DMARC marca `FAIL` porque el dominio educativo `elpuig.xeill.net` no tiene configurado un registro DNS de política DMARC estricta (o no alinea el dominio de firma DKIM por defecto de Google Workspace `gappssmtp.com` con el dominio del centro), aunque el correo es legítimo y pasa SPF y DKIM.
+* **Saltos entre servidores (`Received`):** Leyendo las líneas `Received` de abajo hacia arriba, el mensaje ha pasado por **2 servidores principales** dentro de la infraestructura de Google (tardando 11 segundos en total):
+  1. Sale del servidor de envío de Google `mail-sor-f41.google.com` (`209.85.220.41`) hacia `mx.google.com`.
+  2. Se entrega internamente en el buzón de destino (`xchurata@elpuig.xeill.net`) a través del servidor interno de Google (`2002:a05:612c:9b:b0:635:e47d:1fc5`).
 
 
 
