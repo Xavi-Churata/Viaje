@@ -79,6 +79,8 @@ Enlace: https://maps.app.goo.gl/aZZ5qy7C8de9rqiWA
 3.1. Ruta en Google Maps
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/c2c57e4d-51ba-419e-b747-d6fbdcf57f57" />
 
+Enlace: https://docs.google.com/spreadsheets/d/1tbYntYk1XkPFZl0RWwOEfXGGOuPUkv8p25CopIPBpyA/edit?usp=sharing
+
 3.2. Hoja de cálculo con presupuesto y funciónes
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/3d76297d-c827-4600-bee6-a5b20c115b3e" />
 
