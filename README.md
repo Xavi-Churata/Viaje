@@ -132,3 +132,11 @@ Fase 4
 | 8 | Ruta en Google Maps | Abrir el enlace guardado de Maps | Ruta circular Barcelona-Alemania-Barcelona 
 | 9 | Presupuesto y fórmula `IF` | Revisar suma y condición en Google Sheets | Total de `1460 €` y mensaje `"Dins del pressupost"` 
 | 10 | Seguridad y permisos | Revisar permisos de Sheets y 2FA en `myaccount.google.com` | Acceso solo al profesor/compañero y 2FA activo 
+
+Pregunta final
+
+Diferencia entre compartir con cualquier persona con el enlace  y con personas concretas.
+
+Si compartes la hoja con cualquier persona con el enlace, cualquier persona que tenga la URL puede entrar y ver el documento sin iniciar sesión. En cambio, si compartes con personas concretas, solo pueden acceder las cuentas de Google que tú autorices por correo.
+
+Yo he elegido personas concretas porque es mucho más seguro, mantiene la privacidad del presupuesto y evita que otra gente pueda entrar al archivo.
