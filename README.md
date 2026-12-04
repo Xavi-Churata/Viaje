@@ -74,7 +74,7 @@ Servidores por los que pasa (`Received`): Mirando el código de abajo hacia arri
 
 FASE 3 
 
-Enlace:https://maps.app.goo.gl/aZZ5qy7C8de9rqiWA
+Enlace: https://maps.app.goo.gl/aZZ5qy7C8de9rqiWA
 
 3.1. Ruta en Google Maps
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/c2c57e4d-51ba-419e-b747-d6fbdcf57f57" />
