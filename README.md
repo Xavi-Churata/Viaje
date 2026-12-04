@@ -89,6 +89,8 @@ Enlace: https://docs.google.com/spreadsheets/d/1tbYntYk1XkPFZl0RWwOEfXGGOuPUkv8p
 
 3.4 y 3.5. Crear calendario y añadir eventos
 
+Enlace: https://calendar.google.com/calendar/u/0?cid=Y19iZGVmY2UzZjYzZDcxMWEyODVmODBkM2EyYTJkMDc5MzAzNDI2NDEyMjVjYTFjNGQ4OGViYWRlZGVjNmM3Njk4QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+
 Dia 1
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/44a54e57-9dfd-4bc5-bcf2-768e3bb9c695" />
 
