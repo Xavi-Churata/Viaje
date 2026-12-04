@@ -49,6 +49,7 @@ Salida SMTP: Servidor smtp.gmail.com, puerto 465 o 587 y cifrado SSL/TLS o START
 2.4. Análisis del  mensaje original (SPF, DKIM, DMARC y servidores)
 
 Al abrir el correo de mi compañero (`wbautista@elpuig.xeill.net`) y darle a Mostra l'original, he comprobado estos datos:
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/bcf6f8b0-a5bf-4df9-a8df-b96249edee17" />
 
 SPF (`PASS`): Sale que sí (`PASS` con la IP `209.85.220.41`), así que confirma que el servidor de Google que ha mandado el correo tiene permiso real para hacerlo desde el dominio del instituto.
 DKIM (`PASS`): También sale bien (`PASS`), lo que asegura que nadie ha tocado ni modificado el mensaje por el camino.
